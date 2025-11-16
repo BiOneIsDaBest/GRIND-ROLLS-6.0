@@ -1,0 +1,37 @@
+@echo off
+REM Tên thư mục chính của dự án
+set "project_name=my-website"
+
+REM Tạo thư mục chính
+mkdir %project_name%
+cd %project_name%
+
+REM Tạo các file HTML chính
+echo. > index.html
+echo. > products.html
+echo. > contact.html
+
+REM Tạo các thư mục con
+mkdir assets
+mkdir assets\css
+mkdir assets\js
+mkdir assets\images
+mkdir data
+mkdir components
+
+REM Tạo file CSS và JS
+echo /* CSS chính */ > assets\css\style.css
+echo // JavaScript chính > assets\js\script.js
+
+REM Tạo file dữ liệu sản phẩm
+echo [ ] > data\products.json
+
+REM Tạo các component (tùy chọn)
+echo <!-- Header --> > components\header.html
+echo <!-- Footer --> > components\footer.html
+
+REM Tạo file README
+echo # Website Project > README.md
+
+echo 🎉 Dự án đã được tạo trong thư mục %project_name%
+pause

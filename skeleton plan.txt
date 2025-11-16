@@ -1,0 +1,20 @@
+my-website/
+├── index.html                <-- Trang chủ
+├── products.html             <-- Trang danh sách sản phẩm
+├── contact.html              <-- Trang liên hệ
+
+├── /assets                   <-- Chứa tất cả tài nguyên
+│   ├── /images               <-- Hình ảnh sản phẩm, logo, banner
+│   ├── /css
+│   │   └── style.css         <-- CSS chính
+│   └── /js
+│       └── script.js         <-- JavaScript chính
+
+├── /data
+│   └── products.json         <-- (Optional) Dữ liệu sản phẩm
+
+├── /components               <-- (Optional) Tái sử dụng HTML nhỏ (nếu dùng template engine)
+│   └── header.html
+│   └── footer.html
+
+└── README.md                 <-- Mô tả dự án

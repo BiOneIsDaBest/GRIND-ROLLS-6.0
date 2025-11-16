@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Catering - Grind & Rolls 6.0</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    :root {
+      --main-blue: #1976d2;
+      --main-blue-light: #42a5f5;
+      --main-blue-dark: #0d47a1;
+      --main-bg: #f4f8fb;
+      --main-gray: #e3eaf2;
+      --main-white: #fff;
+    }
+    .popup-success {
+      position: fixed;
+      top: 30px;
+      left: 50%;
+      transform: translateX(-50%) scale(0.95);
+      background: #e67e22;
+      color: #fff;
+      padding: 1rem 2.5rem;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      opacity: 0;
+      z-index: 9999;
+      transition: opacity 0.3s, transform 0.3s;
+      pointer-events: none;
+    }
+    .popup-success.show {
+      opacity: 1;
+      transform: translateX(-50%) scale(1);
+    }
+  </style>
+</head>
+<body style="background:var(--main-bg);">
+  <header class="header">
+    <div class="logo">Grind & Rolls 6.0</div>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="order.html">Order Now</a>
+      <a href="catering.html">Catering</a>
+      <a href="store.html">Store</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+  <section class="hero" style="min-height:180px;background-image:url('https://source.unsplash.com/1200x300/?vietnamese-food,catering');">
+    <div class="hero-content">
+      <h1>Order Catering</h1>
+      <p>Đặt tiệc, sự kiện, hội họp với món Việt tươi ngon!</p>
+    </div>
+  </section>
+  <section class="about" style="max-width:500px;">
+    <form class="order-form">
+      <label>Tên của bạn
+        <input type="text" required />
+      </label>
+      <label>Số điện thoại
+        <input type="tel" required />
+      </label>
+      <label>Email
+        <input type="email" required />
+      </label>
+      <label>Ngày tổ chức
+        <input type="date" required />
+      </label>
+      <label>Số lượng khách
+        <input type="number" min="1" required />
+      </label>
+      <label>Yêu cầu đặc biệt
+        <textarea rows="2"></textarea>
+      </label>
+      <button type="submit" class="btn-main" style="width:100%;margin-top:1rem;">Gửi yêu cầu</button>
+    </form>
+  </section>
+  <footer class="footer" id="contact">
+    <div class="footer-content">
+      <div>
+        <strong>Grind & Rolls 6.0</strong><br>
+        Email: info@onetechfooddemoweb.com<br>
+        <span class="social-icons">
+          <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" class="icon"></a>
+          <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" class="icon"></a>
+        </span>
+      </div>
+      <div>
+        <strong>Opening Hours:</strong><br>
+        Mon-Sat: 9:00 - 21:00<br>
+        Sun: 10:00 - 20:00
+      </div>
+      <div>
+        <strong>Special Notice:</strong><br>
+        South Yarra & Carnegie: closed 24-25/12 & 31/12-1/1<br>
+        Hawthorn & Richmond: closed 24/12-1/1<br>
+        Heidelberg: closed 24-27/12 & 31/12-1/1
+      </div>
+    </div>
+    <p>&copy; 2025 Grind & Rolls 6.0. All rights reserved.</p>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html> 
